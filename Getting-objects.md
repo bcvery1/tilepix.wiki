@@ -1,3 +1,7 @@
+Tile layers are great for drawing images, however you'll often want to prevent your player passing certain areas.  Collision detection should be done with an object layer.
+
+Note: this page is work-in-progress, however the following basic example shows how to get objects from a map.
+
 If you have objects in your map, you can retrieve them like this:
 ```go
 package main
