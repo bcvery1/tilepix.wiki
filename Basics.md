@@ -40,7 +40,7 @@ func main() {
 Result:
 TODO add image
 
-Now, let's create a TMX file in the same directory, adding a new tileset - **ensure that when you create the new tileset, you embed it in the map**.  We're going to add a single tile layer, and draw some tiles. Our tileset looks like this in Tiled:
+Now, let's create a TMX file in the same directory, adding a new tileset - **ensure that when you create the new tileset, you embed it in the map** (TODO: add image of this option).  We're going to add a single tile layer, and draw some tiles. Our tileset looks like this in Tiled:
 TODO add image
 
 The next step is add the map to the window.  This is designed to be a painless, straightforward step.  Let's see how the code has changed:
