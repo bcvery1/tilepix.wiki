@@ -42,8 +42,10 @@ Result:
 
 Now, let's create a TMX file in the same directory:
 ![Tiled creation](https://raw.githubusercontent.com/bcvery1/tilepix/master/.github/assets/wiki/tilepix_mapcreation.png)
+
 Add a new tileset - **ensure that when you create the new tileset, you embed it in the map**
 ![Embed tileset](https://raw.githubusercontent.com/bcvery1/tilepix/master/.github/assets/wiki/tilepix_embeddedtileset.png)
+
 We're going to add a two tile layers, and draw some tiles. Our tileset looks like this in Tiled:
 ![Tiled map](https://raw.githubusercontent.com/bcvery1/tilepix/master/.github/assets/wiki/tilepix_basictiled.png)
 
