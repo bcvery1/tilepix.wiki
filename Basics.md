@@ -38,10 +38,14 @@ func main() {
 ```
 
 Result:
-TODO add image
+![Empty screen](https://raw.githubusercontent.com/bcvery1/tilepix/master/.github/assets/wiki/tilepix_emptyscreen.png)
 
-Now, let's create a TMX file in the same directory, adding a new tileset - **ensure that when you create the new tileset, you embed it in the map** (TODO: add image of this option).  We're going to add a single tile layer, and draw some tiles. Our tileset looks like this in Tiled:
-TODO add image
+Now, let's create a TMX file in the same directory:
+![Tiled creation](https://raw.githubusercontent.com/bcvery1/tilepix/master/.github/assets/wiki/tilepix_mapcreation.png)
+Add a new tileset - **ensure that when you create the new tileset, you embed it in the map**
+![Embed tileset](https://raw.githubusercontent.com/bcvery1/tilepix/master/.github/assets/wiki/tilepix_embeddedtileset.png)
+We're going to add a two tile layers, and draw some tiles. Our tileset looks like this in Tiled:
+![Tiled map](https://raw.githubusercontent.com/bcvery1/tilepix/master/.github/assets/wiki/tilepix_basictiled.png)
 
 The next step is add the map to the window.  This is designed to be a painless, straightforward step.  Let's see how the code has changed:
 ```go
@@ -49,6 +53,8 @@ package main
 
 import (
 	"image/color"
+
+        _ "image/png"
 
 	"github.com/bcvery1/tilepix"
 
@@ -91,13 +97,13 @@ func main() {
 }
 ```
 
-Only a few additional lines.  First we read the TMX file using the `tilepix.Read` function, then we use the `m.DrawAll` function to draw all layers (we only have one at the moment) to the window.   The `DrawAll` function takes three parameters:
+Only a few additional lines.  First we must have a blank import for `"image/png"`, this is the format the tileset is saved in.  Then we read the TMX file using the `tilepix.Read` function, then we use the `m.DrawAll` function to draw all layers (we only have one at the moment) to the window.   The `DrawAll` function takes three parameters:
  - The target to draw the layers to.  Most of the time, you'll want to draw directly to the window.
  - The colour to clear the internal batches to.  This is effectively the colour you'd like to be the transparency colour.   We have used `color.Transparent`.
  - The matrix to apply to the layers.  This is provided for more advanced features, you'll almost always want to have this as `pixel.IM` so that the layers are not shifted.
 
 If we run the code now:
-TODO add image
+![Map](https://raw.githubusercontent.com/bcvery1/tilepix/master/.github/assets/wiki/tilepix_basicswindow.png)
 
 As you can see, the bottom-left corner is the bottom-left of the map we drew in Tiled.  While this is simple to do, it generally won't be much use if your map is bigger than the window you're drawing.  Let's try moving around the map.  There is nothing special about TilePix to learn that Pixel doesn't already teach you.  Let's add a camera position and you can try moving around the map by running the code yourself:
 ```go
